@@ -22,8 +22,8 @@
       {
         "at_second": 0,
         "zoom": 1,
-        "x": 960,
-        "y": 540
+        "x": 891.7333333333333,
+        "y": 537.8666666666667
       }
     ]
   },
@@ -34,8 +34,8 @@
       "position": "2",
       "layer": 5,
       "screen_position": {
-        "x": 664,
-        "y": 428
+        "x": -440,
+        "y": 371
       },
       "scale": 0.55,
       "overlay_scale": 1,
@@ -54,7 +54,7 @@
           "mouth": "HAPPY"
         }
       ],
-      "speaker": "",
+      "speaker": "SPEAKER_02",
       "gaze": {
         "x": 15,
         "y": 2
@@ -98,12 +98,12 @@
         {
           "at_second": 90,
           "x": 15,
-          "y": 15
+          "y": -15
         },
         {
           "at_second": 90.9583,
           "x": 15,
-          "y": 15
+          "y": -15
         },
         {
           "at_second": 91,
@@ -123,29 +123,33 @@
       ],
       "moves": [
         {
-          "at_second": 220,
+          "at_second": 2,
           "transition_fps": 8,
           "move_fps": 10,
           "segments": [
             {
               "position": "2",
               "from": {
-                "x": -395,
-                "y": 380
+                "x": -433,
+                "y": 440
               },
               "to": {
                 "x": 752,
                 "y": 398
               },
-              "duration_seconds": 3,
+              "duration_seconds": 4,
               "skip_transition": false,
               "reverse": false,
-              "flip_x": false
+              "flip_x": false,
+              "gaze": {
+                "x": 10,
+                "y": 0
+              }
             }
           ]
         },
         {
-          "at_second": 2,
+          "at_second": 220,
           "transition_fps": 8,
           "move_fps": 10,
           "segments": [
@@ -156,17 +160,13 @@
                 "y": 398
               },
               "to": {
-                "x": -433,
-                "y": 440
+                "x": -395,
+                "y": 380
               },
-              "duration_seconds": 4,
+              "duration_seconds": 3,
               "skip_transition": false,
               "reverse": false,
-              "flip_x": true,
-              "gaze": {
-                "x": -10,
-                "y": 0
-              }
+              "flip_x": true
             }
           ]
         }
@@ -244,7 +244,7 @@
           "mouth": "HAPPY"
         }
       ],
-      "speaker": "",
+      "speaker": "SPEAKER_01",
       "gaze": {
         "x": -10,
         "y": 0
@@ -293,12 +293,12 @@
         {
           "at_second": 143,
           "x": -10,
-          "y": 15
+          "y": -15
         },
         {
           "at_second": 144.9583,
           "x": -10,
-          "y": 15
+          "y": -15
         },
         {
           "at_second": 145,
@@ -635,7 +635,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 357,
+        "start_second": 257,
         "duration_seconds": 20
       },
       "effects": [
@@ -673,7 +673,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 358.5,
+        "start_second": 258.5,
         "duration_seconds": 20
       },
       "effects": [
@@ -711,7 +711,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 360,
+        "start_second": 260,
         "duration_seconds": 20
       },
       "effects": [
@@ -749,7 +749,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 361.5,
+        "start_second": 261.5,
         "duration_seconds": 20
       },
       "effects": [
@@ -787,7 +787,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 363,
+        "start_second": 263,
         "duration_seconds": 29
       },
       "effects": [
@@ -1212,11 +1212,11 @@
       "layer": 1,
       "idle": "sun",
       "screen_position": {
-        "x": 1165,
-        "y": 595
+        "x": 1001,
+        "y": 491
       },
       "scale": 1,
-      "flip_x": true,
+      "flip_x": false,
       "active_window": {
         "start_second": 119,
         "duration_seconds": 3
