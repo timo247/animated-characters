@@ -22,8 +22,8 @@
       {
         "at_second": 0,
         "zoom": 1,
-        "x": 891.7333333333333,
-        "y": 537.8666666666667
+        "x": 955.7333333333322,
+        "y": 542.1333333333333
       }
     ]
   },
@@ -52,6 +52,26 @@
         {
           "at_second": 220,
           "mouth": "HAPPY"
+        },
+        {
+          "at_second": 190,
+          "mouth": "UNHAPPY"
+        },
+        {
+          "at_second": 155,
+          "mouth": "UNHAPPY"
+        },
+        {
+          "at_second": 164,
+          "eyes": "HAPPY"
+        },
+        {
+          "at_second": 118,
+          "eyes": "UNHAPPY"
+        },
+        {
+          "at_second": 121,
+          "eyes": "HAPPY"
         }
       ],
       "speaker": "SPEAKER_02",
@@ -119,11 +139,21 @@
           "at_second": 92,
           "x": 15,
           "y": 3
+        },
+        {
+          "at_second": 240.9583,
+          "x": 15,
+          "y": 3
+        },
+        {
+          "at_second": 241,
+          "x": -15,
+          "y": 3
         }
       ],
       "moves": [
         {
-          "at_second": 2,
+          "at_second": 10,
           "transition_fps": 8,
           "move_fps": 10,
           "segments": [
@@ -160,8 +190,8 @@
                 "y": 398
               },
               "to": {
-                "x": -395,
-                "y": 380
+                "x": -449,
+                "y": 384
               },
               "duration_seconds": 3,
               "skip_transition": false,
@@ -242,6 +272,30 @@
         {
           "at_second": 245,
           "mouth": "HAPPY"
+        },
+        {
+          "at_second": 156,
+          "eyes": "HAPPY"
+        },
+        {
+          "at_second": 166,
+          "eyes": "UNHAPPY"
+        },
+        {
+          "at_second": 168,
+          "mouth": "UNHAPPY"
+        },
+        {
+          "at_second": 177,
+          "eyes": "HAPPY"
+        },
+        {
+          "at_second": 182,
+          "eyes": "UNHAPPY"
+        },
+        {
+          "at_second": 79,
+          "eyes": "UNHAPPY"
         }
       ],
       "speaker": "SPEAKER_01",
@@ -326,7 +380,34 @@
           "y": -5
         }
       ],
-      "moves": [],
+      "moves": [
+        {
+          "at_second": 235,
+          "transition_fps": 8,
+          "move_fps": 10,
+          "segments": [
+            {
+              "position": "1",
+              "from": {
+                "x": 1212,
+                "y": 332
+              },
+              "to": {
+                "x": 1123,
+                "y": 340
+              },
+              "duration_seconds": 1.5,
+              "skip_transition": true,
+              "reverse": false,
+              "flip_x": true,
+              "gaze": {
+                "x": 10,
+                "y": 5
+              }
+            }
+          ]
+        }
+      ],
       "dialogue": null
     }
   ],
@@ -635,7 +716,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 257,
+        "start_second": 230,
         "duration_seconds": 20
       },
       "effects": [
@@ -649,7 +730,7 @@
           "axis": "y"
         }
       ],
-      "text": "Narratteur: Joanna Demaurex",
+      "text": "Narrateur: Victor Tillmanns",
       "font": {
         "file": "PoetsenOne-Regular.ttf",
         "size": 36,
@@ -673,7 +754,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 258.5,
+        "start_second": 231.5,
         "duration_seconds": 20
       },
       "effects": [
@@ -711,7 +792,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 260,
+        "start_second": 233,
         "duration_seconds": 20
       },
       "effects": [
@@ -749,7 +830,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 261.5,
+        "start_second": 234.5,
         "duration_seconds": 20
       },
       "effects": [
@@ -787,7 +868,7 @@
       "flip_x": false,
       "layer": -10,
       "active_window": {
-        "start_second": 263,
+        "start_second": 235,
         "duration_seconds": 29
       },
       "effects": [
@@ -813,6 +894,174 @@
         ]
       },
       "align": "center"
+    },
+    {
+      "id": "texte-3",
+      "type": "text",
+      "screen_position": {
+        "x": 46,
+        "y": 78
+      },
+      "scale": 1,
+      "flip_x": false,
+      "layer": -10,
+      "active_window": {
+        "start_second": 170,
+        "duration_seconds": 44
+      },
+      "effects": [
+        {
+          "type": "fade",
+          "start_second": 0,
+          "duration_seconds": 1,
+          "from": 0,
+          "to": 1,
+          "easing": "linear"
+        }
+      ],
+      "text": "Espérer décrire tout ce qui est juste et injuste dans un texte est illusoire",
+      "font": {
+        "file": "PoetsenOne-Regular.ttf",
+        "size": 32,
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "align": "left"
+    },
+    {
+      "id": "texte-4",
+      "type": "text",
+      "screen_position": {
+        "x": 46,
+        "y": 183
+      },
+      "scale": 1,
+      "flip_x": false,
+      "layer": -10,
+      "active_window": {
+        "start_second": 194,
+        "duration_seconds": 20
+      },
+      "text": "Ce n'est pas parce qu'on écit des textes compliqués qu'on mérite des avantages sociaux",
+      "font": {
+        "file": "PoetsenOne-Regular.ttf",
+        "size": 32,
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "align": "left"
+    },
+    {
+      "id": "asian-flowers-1-10",
+      "type": "image",
+      "screen_position": {
+        "x": -38,
+        "y": 16
+      },
+      "scale": 0.4,
+      "flip_x": false,
+      "layer": 95,
+      "movement_timeline": [
+        {
+          "at_second": 0,
+          "x": -427,
+          "y": -23
+        },
+        {
+          "at_second": 100,
+          "x": 1904,
+          "y": 4
+        }
+      ],
+      "decor": "cloud-2",
+      "color": "DAY"
+    },
+    {
+      "id": "asian-flowers-1-17",
+      "type": "image",
+      "screen_position": {
+        "x": -450,
+        "y": 2
+      },
+      "scale": 0.4,
+      "flip_x": false,
+      "layer": 96,
+      "movement_timeline": [
+        {
+          "at_second": 0,
+          "x": -449,
+          "y": 17
+        },
+        {
+          "at_second": 100,
+          "x": 1880,
+          "y": 11
+        }
+      ],
+      "decor": "cloud-1",
+      "color": "DAY"
+    },
+    {
+      "id": "asian-flowers-1-18",
+      "type": "image",
+      "screen_position": {
+        "x": 1900,
+        "y": -11
+      },
+      "scale": 0.65,
+      "flip_x": true,
+      "layer": 94,
+      "active_window": {
+        "start_second": 50,
+        "duration_seconds": 10
+      },
+      "movement_timeline": [
+        {
+          "at_second": 50,
+          "x": 1900,
+          "y": -11
+        },
+        {
+          "at_second": 65,
+          "x": -121,
+          "y": 10
+        }
+      ],
+      "decor": "background-bird",
+      "color": "DARK"
+    },
+    {
+      "id": "asian-flowers-1-19",
+      "type": "image",
+      "screen_position": {
+        "x": -393,
+        "y": 33
+      },
+      "scale": 0.3,
+      "flip_x": false,
+      "layer": 98,
+      "movement_timeline": [
+        {
+          "at_second": 50,
+          "x": -426,
+          "y": 14
+        },
+        {
+          "at_second": 250,
+          "x": 1890,
+          "y": 34
+        }
+      ],
+      "decor": "cloud-2",
+      "color": "DAY"
     }
   ],
   "statics": [
@@ -823,13 +1072,13 @@
       "layer": 1,
       "idle": "clover",
       "screen_position": {
-        "x": 922,
-        "y": 510
+        "x": 1026,
+        "y": 434
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
-        "start_second": 13,
+        "start_second": 15,
         "duration_seconds": 3
       },
       "effects": [
@@ -849,41 +1098,15 @@
       "layer": 1,
       "idle": "question-marks-thoughts",
       "screen_position": {
-        "x": 956,
-        "y": 483
+        "x": 965,
+        "y": 406
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 23,
+        "start_second": 28,
         "duration_seconds": 3
       }
-    },
-    {
-      "id": "emotion-buble-3",
-      "static": "emotion-buble",
-      "color": "voie-de-la-savane",
-      "layer": 1,
-      "idle": "pen",
-      "screen_position": {
-        "x": 1168,
-        "y": 526
-      },
-      "scale": 1,
-      "flip_x": true,
-      "active_window": {
-        "start_second": 27,
-        "duration_seconds": 3
-      },
-      "effects": [
-        {
-          "type": "fade",
-          "start_second": 0,
-          "from": 0,
-          "to": 1,
-          "easing": "linear"
-        }
-      ]
     },
     {
       "id": "emotion-buble-4",
@@ -892,13 +1115,13 @@
       "layer": 1,
       "idle": "exclamation-mark",
       "screen_position": {
-        "x": 1159,
-        "y": 528
+        "x": 1231,
+        "y": 570
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 38,
+        "start_second": 36,
         "duration_seconds": 3
       },
       "effects": [
@@ -918,13 +1141,13 @@
       "layer": 1,
       "idle": "question-marks-expressed",
       "screen_position": {
-        "x": 961,
-        "y": 556
+        "x": 973,
+        "y": 410
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
-        "start_second": 40,
+        "start_second": 38,
         "duration_seconds": 3
       },
       "effects": [
@@ -944,13 +1167,13 @@
       "layer": 1,
       "idle": "open-book",
       "screen_position": {
-        "x": 1385,
-        "y": 555
+        "x": 1327,
+        "y": 569
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
-        "start_second": 44,
+        "start_second": 42,
         "duration_seconds": 3
       },
       "effects": [
@@ -970,8 +1193,8 @@
       "layer": 1,
       "idle": "angel",
       "screen_position": {
-        "x": 1182,
-        "y": 552
+        "x": 1224,
+        "y": 558
       },
       "scale": 1,
       "flip_x": true,
@@ -996,13 +1219,13 @@
       "layer": 1,
       "idle": "scale",
       "screen_position": {
-        "x": 1156,
-        "y": 570
+        "x": 1232,
+        "y": 566
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 58,
+        "start_second": 66,
         "duration_seconds": 3
       },
       "effects": [
@@ -1022,39 +1245,13 @@
       "layer": 1,
       "idle": "sage",
       "screen_position": {
-        "x": 1164,
-        "y": 554
+        "x": 1232,
+        "y": 568
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 83,
-        "duration_seconds": 3
-      },
-      "effects": [
-        {
-          "type": "fade",
-          "start_second": 0,
-          "from": 0,
-          "to": 1,
-          "easing": "linear"
-        }
-      ]
-    },
-    {
-      "id": "emotion-buble-10",
-      "static": "emotion-buble",
-      "color": "voie-de-la-savane",
-      "layer": 1,
-      "idle": "magnifying-glass",
-      "screen_position": {
-        "x": 1373,
-        "y": 543
-      },
-      "scale": 1,
-      "flip_x": false,
-      "active_window": {
-        "start_second": 88,
+        "start_second": 80,
         "duration_seconds": 3
       },
       "effects": [
@@ -1074,8 +1271,8 @@
       "layer": 1,
       "idle": "question-marks-thoughts",
       "screen_position": {
-        "x": 952,
-        "y": 426
+        "x": 1087,
+        "y": 404
       },
       "scale": 1,
       "flip_x": true,
@@ -1100,8 +1297,8 @@
       "layer": 1,
       "idle": "exclamation-mark",
       "screen_position": {
-        "x": 1175,
-        "y": 590
+        "x": 1237,
+        "y": 552
       },
       "scale": 1,
       "flip_x": true,
@@ -1126,8 +1323,8 @@
       "layer": 1,
       "idle": "three-dots",
       "screen_position": {
-        "x": 993,
-        "y": 448
+        "x": 982,
+        "y": 404
       },
       "scale": 1,
       "flip_x": false,
@@ -1143,13 +1340,13 @@
       "layer": 1,
       "idle": "three-dots",
       "screen_position": {
-        "x": 1154,
-        "y": 590
+        "x": 1344,
+        "y": 540
       },
       "scale": 1,
-      "flip_x": true,
+      "flip_x": false,
       "active_window": {
-        "start_second": 94,
+        "start_second": 96,
         "duration_seconds": 18
       }
     },
@@ -1160,39 +1357,13 @@
       "layer": 1,
       "idle": "clover",
       "screen_position": {
-        "x": 1002,
-        "y": 447
+        "x": 988,
+        "y": 417
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
         "start_second": 116,
-        "duration_seconds": 3
-      },
-      "effects": [
-        {
-          "type": "fade",
-          "start_second": 0,
-          "from": 0,
-          "to": 1,
-          "easing": "linear"
-        }
-      ]
-    },
-    {
-      "id": "emotion-buble-16",
-      "static": "emotion-buble",
-      "color": "voie-de-la-savane",
-      "layer": 1,
-      "idle": "exclamation-mark",
-      "screen_position": {
-        "x": 1394,
-        "y": 551
-      },
-      "scale": 1,
-      "flip_x": false,
-      "active_window": {
-        "start_second": 118,
         "duration_seconds": 3
       },
       "effects": [
@@ -1212,34 +1383,8 @@
       "layer": 1,
       "idle": "sun",
       "screen_position": {
-        "x": 1001,
-        "y": 491
-      },
-      "scale": 1,
-      "flip_x": false,
-      "active_window": {
-        "start_second": 119,
-        "duration_seconds": 3
-      },
-      "effects": [
-        {
-          "type": "fade",
-          "start_second": 0,
-          "from": 0,
-          "to": 1,
-          "easing": "linear"
-        }
-      ]
-    },
-    {
-      "id": "emotion-buble-18",
-      "static": "emotion-buble",
-      "color": "voie-de-la-savane",
-      "layer": 1,
-      "idle": "hearths",
-      "screen_position": {
-        "x": 1008,
-        "y": 444
+        "x": 1003,
+        "y": 417
       },
       "scale": 1,
       "flip_x": false,
@@ -1264,13 +1409,13 @@
       "layer": 1,
       "idle": "temple",
       "screen_position": {
-        "x": 1155,
-        "y": 584
+        "x": 1227,
+        "y": 564
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 134,
+        "start_second": 130,
         "duration_seconds": 3
       },
       "effects": [
@@ -1290,8 +1435,8 @@
       "layer": 1,
       "idle": "statue",
       "screen_position": {
-        "x": 1166,
-        "y": 538
+        "x": 1228,
+        "y": 554
       },
       "scale": 1,
       "flip_x": true,
@@ -1316,13 +1461,13 @@
       "layer": 1,
       "idle": "coins",
       "screen_position": {
-        "x": 1173,
-        "y": 557
+        "x": 1364,
+        "y": 559
       },
       "scale": 1,
-      "flip_x": true,
+      "flip_x": false,
       "active_window": {
-        "start_second": 153,
+        "start_second": 150,
         "duration_seconds": 3
       },
       "effects": [
@@ -1342,8 +1487,8 @@
       "layer": 1,
       "idle": "water-drop",
       "screen_position": {
-        "x": 980,
-        "y": 454
+        "x": 981,
+        "y": 408
       },
       "scale": 1,
       "flip_x": false,
@@ -1368,13 +1513,13 @@
       "layer": 1,
       "idle": "planet",
       "screen_position": {
-        "x": 762,
-        "y": 449
+        "x": 834,
+        "y": 405
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 172,
+        "start_second": 170,
         "duration_seconds": 3
       },
       "effects": [
@@ -1394,8 +1539,8 @@
       "layer": 1,
       "idle": "jar",
       "screen_position": {
-        "x": 983,
-        "y": 444
+        "x": 973,
+        "y": 404
       },
       "scale": 1,
       "flip_x": false,
@@ -1420,39 +1565,13 @@
       "layer": 1,
       "idle": "question-marks-expressed",
       "screen_position": {
-        "x": 1188,
-        "y": 552
-      },
-      "scale": 1,
-      "flip_x": true,
-      "active_window": {
-        "start_second": 175,
-        "duration_seconds": 3
-      },
-      "effects": [
-        {
-          "type": "fade",
-          "start_second": 0,
-          "from": 0,
-          "to": 1,
-          "easing": "linear"
-        }
-      ]
-    },
-    {
-      "id": "emotion-buble-26",
-      "static": "emotion-buble",
-      "color": "voie-de-la-savane",
-      "layer": 1,
-      "idle": "question-marks-thoughts",
-      "screen_position": {
-        "x": 798,
-        "y": 442
+        "x": 1347,
+        "y": 576
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
-        "start_second": 190,
+        "start_second": 175,
         "duration_seconds": 3
       },
       "effects": [
@@ -1472,13 +1591,13 @@
       "layer": 1,
       "idle": "hand-writing",
       "screen_position": {
-        "x": 796,
-        "y": 455
+        "x": 824,
+        "y": 394
       },
       "scale": 1,
       "flip_x": true,
       "active_window": {
-        "start_second": 192,
+        "start_second": 190,
         "duration_seconds": 3
       },
       "effects": [
@@ -1498,13 +1617,13 @@
       "layer": 1,
       "idle": "crown",
       "screen_position": {
-        "x": 996,
-        "y": 435
+        "x": 968,
+        "y": 389
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
-        "start_second": 193,
+        "start_second": 192,
         "duration_seconds": 3
       },
       "effects": [
@@ -1524,8 +1643,8 @@
       "layer": 1,
       "idle": "exclamation-mark",
       "screen_position": {
-        "x": 1182,
-        "y": 562
+        "x": 1240,
+        "y": 544
       },
       "scale": 1,
       "flip_x": true,
@@ -1544,19 +1663,62 @@
       ]
     },
     {
-      "id": "emotion-buble-30",
+      "id": "emotion-buble-3",
       "static": "emotion-buble",
       "color": "voie-de-la-savane",
       "layer": 1,
-      "idle": "water-drop",
+      "idle": "pen",
       "screen_position": {
-        "x": 983,
-        "y": 451
+        "x": 1339,
+        "y": 547
       },
       "scale": 1,
       "flip_x": false,
       "active_window": {
-        "start_second": 200,
+        "start_second": 239,
+        "duration_seconds": 3
+      },
+      "effects": [
+        {
+          "type": "fade",
+          "start_second": 0,
+          "from": 0,
+          "to": 1,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "id": "emotion-buble-16",
+      "static": "emotion-buble",
+      "color": "voie-de-la-savane",
+      "layer": 1,
+      "idle": "diva",
+      "screen_position": {
+        "x": 1340,
+        "y": 561
+      },
+      "scale": 1,
+      "flip_x": false,
+      "active_window": {
+        "start_second": 180,
+        "duration_seconds": 3
+      }
+    },
+    {
+      "id": "emotion-buble-18",
+      "static": "emotion-buble",
+      "color": "voie-de-la-savane",
+      "layer": 1,
+      "idle": "question-marks-thoughts",
+      "screen_position": {
+        "x": 1232,
+        "y": 543
+      },
+      "scale": 1,
+      "flip_x": false,
+      "active_window": {
+        "start_second": 248,
         "duration_seconds": 3
       },
       "effects": [
@@ -1601,7 +1763,7 @@
       "id": "voile-2",
       "active_window": {
         "start_second": 94,
-        "duration_seconds": 112
+        "duration_seconds": 18
       },
       "color": [
         255,
