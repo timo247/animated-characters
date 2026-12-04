@@ -116,6 +116,14 @@
     return "SANS_SPEAKER";
   }
 
+  // Change le speaker du segment ET de tous ses mots (words[].speaker).
+  function setSegmentSpeaker(seg, id) {
+    seg.speaker = id;
+    if (Array.isArray(seg.words)) {
+      for (const w of seg.words) w.speaker = id;
+    }
+  }
+
   function ensureCharacter(id) {
     if (!state.characters[id]) {
       const n = Object.keys(state.characters).length;
@@ -676,7 +684,7 @@
 
     dom.segSpeakerSelect.addEventListener("change", () => {
       if (!state.selectedSegment) return;
-      state.selectedSegment.speaker = dom.segSpeakerSelect.value;
+      setSegmentSpeaker(state.selectedSegment, dom.segSpeakerSelect.value);
       markDirty();
       renderTimeline();
       renderNowStrip();
@@ -690,7 +698,7 @@
       persistCharacters();
       dom.newSpeakerInput.value = "";
       if (state.selectedSegment) {
-        state.selectedSegment.speaker = id;
+        setSegmentSpeaker(state.selectedSegment, id);
         markDirty();
       }
       renderLegend();

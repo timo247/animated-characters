@@ -691,28 +691,28 @@
           "start": 38.854,
           "end": 38.955,
           "score": 0.727,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "faites-vous",
           "start": 38.975,
           "end": 39.255,
           "score": 0.709,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "donc",
           "start": 39.275,
           "end": 40.176,
           "score": 0.92,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "?",
           "start": 40.196,
           "end": 40.216,
           "score": 0.002,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.055362655930680994,
@@ -856,21 +856,21 @@
           "start": 44.982,
           "end": 45.122,
           "score": 0.851,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "règles",
           "start": 45.142,
           "end": 45.703,
           "score": 0.908,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "?",
           "start": 45.723,
           "end": 45.763,
           "score": 0.461,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.055362655930680994,
@@ -1009,49 +1009,49 @@
           "start": 49.728,
           "end": 49.828,
           "score": 0.776,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "quel",
           "start": 49.888,
           "end": 50.048,
           "score": 0.82,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "genre",
           "start": 50.068,
           "end": 50.209,
           "score": 0.624,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "de",
           "start": 50.249,
           "end": 50.309,
           "score": 0.768,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "règles",
           "start": 50.349,
           "end": 50.569,
           "score": 0.697,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "gravez-vous",
           "start": 50.609,
           "end": 51.33,
           "score": 0.852,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "?",
           "start": 51.35,
           "end": 51.39,
           "score": 0.372,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.055362655930680994,
@@ -1353,42 +1353,42 @@
           "start": 61.388,
           "end": 61.629,
           "score": 0.54,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "le",
           "start": 61.669,
           "end": 61.749,
           "score": 0.912,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "permettra",
           "start": 61.789,
           "end": 62.13,
           "score": 0.862,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "à",
           "start": 62.21,
           "end": 62.29,
           "score": 0.605,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "qui",
           "start": 62.31,
           "end": 62.751,
           "score": 0.691,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "?",
           "start": 62.771,
           "end": 62.791,
           "score": 0.65,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.069683904449145,
@@ -1720,21 +1720,21 @@
           "start": 73.638,
           "end": 73.698,
           "score": 0.443,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "je",
           "start": 73.718,
           "end": 73.899,
           "score": 0.922,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "vois.",
           "start": 73.939,
           "end": 74.601,
           "score": 0.805,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.069683904449145,
@@ -1773,41 +1773,42 @@
           "start": 76.485,
           "end": 76.586,
           "score": 0.722,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "d'où",
           "start": 76.606,
           "end": 76.686,
           "score": 0.298,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "viennent",
           "start": 76.706,
           "end": 76.946,
           "score": 0.773,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "ces",
           "start": 76.987,
           "end": 77.107,
           "score": 0.799,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "règles",
           "start": 77.127,
           "end": 77.568,
           "score": 0.899,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "?",
           "start": 77.588,
           "end": 77.608,
-          "score": 1
+          "score": 1,
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.069683904449145,
@@ -2109,21 +2110,21 @@
           "start": 88.769,
           "end": 88.81,
           "score": 0.008,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "conduite",
           "start": 88.83,
           "end": 88.99,
           "score": 0.009,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "citoyenne...",
           "start": 89.01,
           "end": 90.955,
           "score": 0.246,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.09913531538930911,
@@ -2268,7 +2269,8 @@
           "word": "?",
           "start": 95.105,
           "end": 95.125,
-          "score": 0.999
+          "score": 0.999,
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.09913531538930911,
@@ -2798,35 +2800,35 @@
           "start": 116.104,
           "end": 116.245,
           "score": 0.667,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "là",
           "start": 116.285,
           "end": 116.385,
           "score": 0.832,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "votre",
           "start": 116.425,
           "end": 116.625,
           "score": 0.906,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "perte",
           "start": 116.685,
           "end": 117.686,
           "score": 0.892,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "?",
           "start": 117.707,
           "end": 117.727,
           "score": 0.204,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.03262165905410097,
@@ -2872,7 +2874,7 @@
           "start": 118.387,
           "end": 118.988,
           "score": 0.593,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.03262165905410097,
@@ -3353,28 +3355,28 @@
           "start": 135.25,
           "end": 136.012,
           "score": 0.157,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "qui",
           "start": 136.032,
           "end": 136.092,
           "score": 0.001,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "est",
           "start": 136.112,
           "end": 136.172,
           "score": 0.203,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "intéressant.",
           "start": 136.212,
           "end": 136.814,
           "score": 0.348,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.04532724109320146,
@@ -3818,21 +3820,21 @@
           "start": 154.302,
           "end": 154.723,
           "score": 0.545,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "je",
           "start": 154.743,
           "end": 154.823,
           "score": 0.763,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "vois.",
           "start": 154.883,
           "end": 155.524,
           "score": 0.808,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.06390224187037884,
@@ -4339,14 +4341,14 @@
           "start": 171.867,
           "end": 172.688,
           "score": 0.871,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "?",
           "start": 172.708,
           "end": 172.728,
           "score": 0.593,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.06390224187037884,
@@ -4362,63 +4364,63 @@
           "start": 172.748,
           "end": 172.828,
           "score": 0.428,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "qu'est-il",
           "start": 172.848,
           "end": 173.229,
           "score": 0.462,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "donc",
           "start": 173.249,
           "end": 173.349,
           "score": 0.914,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "de",
           "start": 173.389,
           "end": 173.429,
           "score": 0.76,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "plus",
           "start": 173.469,
           "end": 173.569,
           "score": 0.843,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "important",
           "start": 173.609,
           "end": 173.89,
           "score": 0.874,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "que",
           "start": 173.91,
           "end": 173.99,
           "score": 0.742,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "cela",
           "start": 174.03,
           "end": 174.691,
           "score": 0.896,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "?",
           "start": 174.711,
           "end": 174.731,
           "score": 0.26,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.06390224187037884,
@@ -4813,21 +4815,21 @@
           "start": 188.553,
           "end": 188.753,
           "score": 0.588,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "lien",
           "start": 188.773,
           "end": 188.933,
           "score": 0.389,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "y",
           "start": 188.953,
           "end": 188.973,
           "score": 0.681,
-          "speaker": "SPEAKER_01"
+          "speaker": "SPEAKER_02"
         },
         {
           "word": "a-t-il",
@@ -4976,56 +4978,56 @@
           "start": 194.679,
           "end": 194.859,
           "score": 0.377,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "voyons,",
           "start": 194.879,
           "end": 195.28,
           "score": 0.759,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "il",
           "start": 195.3,
           "end": 195.36,
           "score": 0.862,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "en",
           "start": 195.4,
           "end": 195.46,
           "score": 0.886,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "a",
           "start": 195.52,
           "end": 195.58,
           "score": 0.912,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "toujours",
           "start": 195.62,
           "end": 195.8,
           "score": 0.924,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "été",
           "start": 195.84,
           "end": 195.98,
           "score": 0.79,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "ainsi.",
           "start": 196.041,
           "end": 196.701,
           "score": 0.897,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.06100399115829603,
@@ -5041,70 +5043,70 @@
           "start": 196.741,
           "end": 196.801,
           "score": 0.649,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "puis,",
           "start": 196.841,
           "end": 197.062,
           "score": 0.66,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "prenez",
           "start": 197.082,
           "end": 197.302,
           "score": 0.655,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "garde",
           "start": 197.342,
           "end": 197.482,
           "score": 0.783,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "au",
           "start": 197.542,
           "end": 197.582,
           "score": 0,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "temps",
           "start": 197.602,
           "end": 197.702,
           "score": 0.001,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "que",
           "start": 197.722,
           "end": 197.782,
           "score": 0.269,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "vous",
           "start": 197.802,
           "end": 197.882,
           "score": 0.816,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "employez",
           "start": 197.923,
           "end": 198.243,
           "score": 0.845,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         },
         {
           "word": "mademoiselle.",
           "start": 198.303,
           "end": 199.624,
           "score": 0.475,
-          "speaker": "SPEAKER_02"
+          "speaker": "SPEAKER_01"
         }
       ],
       "avg_logprob": -0.06100399115829603,
@@ -5562,7 +5564,7 @@
           "start": 219.973,
           "end": 220.113,
           "score": 0.058,
-          "speaker": "SPEAKER_00"
+          "speaker": "SPEAKER_02"
         }
       ],
       "avg_logprob": -0.09116790311063751,
@@ -6631,7 +6633,8 @@
           "word": "fait.",
           "start": 262.171,
           "end": 262.272,
-          "score": 0.208
+          "score": 0.208,
+          "speaker": "SPEAKER_00"
         }
       ],
       "avg_logprob": -0.05855887210262673,
@@ -7253,28 +7256,28 @@
       "start": 38.854,
       "end": 38.955,
       "score": 0.727,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "faites-vous",
       "start": 38.975,
       "end": 39.255,
       "score": 0.709,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "donc",
       "start": 39.275,
       "end": 40.176,
       "score": 0.92,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "?",
       "start": 40.196,
       "end": 40.216,
       "score": 0.002,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Eh",
@@ -7400,21 +7403,21 @@
       "start": 44.982,
       "end": 45.122,
       "score": 0.851,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "règles",
       "start": 45.142,
       "end": 45.703,
       "score": 0.908,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "?",
       "start": 45.723,
       "end": 45.763,
       "score": 0.461,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Oui",
@@ -7526,49 +7529,49 @@
       "start": 49.728,
       "end": 49.828,
       "score": 0.776,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "quel",
       "start": 49.888,
       "end": 50.048,
       "score": 0.82,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "genre",
       "start": 50.068,
       "end": 50.209,
       "score": 0.624,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "de",
       "start": 50.249,
       "end": 50.309,
       "score": 0.768,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "règles",
       "start": 50.349,
       "end": 50.569,
       "score": 0.697,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "gravez-vous",
       "start": 50.609,
       "end": 51.33,
       "score": 0.852,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "?",
       "start": 51.35,
       "end": 51.39,
       "score": 0.372,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Il",
@@ -7834,42 +7837,42 @@
       "start": 61.388,
       "end": 61.629,
       "score": 0.54,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "le",
       "start": 61.669,
       "end": 61.749,
       "score": 0.912,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "permettra",
       "start": 61.789,
       "end": 62.13,
       "score": 0.862,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "à",
       "start": 62.21,
       "end": 62.29,
       "score": 0.605,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "qui",
       "start": 62.31,
       "end": 62.751,
       "score": 0.691,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "?",
       "start": 62.771,
       "end": 62.791,
       "score": 0.65,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Cela",
@@ -8156,21 +8159,21 @@
       "start": 73.638,
       "end": 73.698,
       "score": 0.443,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "je",
       "start": 73.718,
       "end": 73.899,
       "score": 0.922,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "vois.",
       "start": 73.939,
       "end": 74.601,
       "score": 0.805,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Très",
@@ -8191,41 +8194,42 @@
       "start": 76.485,
       "end": 76.586,
       "score": 0.722,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "d'où",
       "start": 76.606,
       "end": 76.686,
       "score": 0.298,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "viennent",
       "start": 76.706,
       "end": 76.946,
       "score": 0.773,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "ces",
       "start": 76.987,
       "end": 77.107,
       "score": 0.799,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "règles",
       "start": 77.127,
       "end": 77.568,
       "score": 0.899,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "?",
       "start": 77.588,
       "end": 77.608,
-      "score": 1
+      "score": 1,
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Mademoiselle",
@@ -8491,21 +8495,21 @@
       "start": 88.769,
       "end": 88.81,
       "score": 0.008,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "conduite",
       "start": 88.83,
       "end": 88.99,
       "score": 0.009,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "citoyenne...",
       "start": 89.01,
       "end": 90.955,
       "score": 0.246,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Mais",
@@ -8623,7 +8627,8 @@
       "word": "?",
       "start": 95.105,
       "end": 95.125,
-      "score": 0.999
+      "score": 0.999,
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "À",
@@ -9099,35 +9104,35 @@
       "start": 116.104,
       "end": 116.245,
       "score": 0.667,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "là",
       "start": 116.285,
       "end": 116.385,
       "score": 0.832,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "votre",
       "start": 116.425,
       "end": 116.625,
       "score": 0.906,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "perte",
       "start": 116.685,
       "end": 117.686,
       "score": 0.892,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "?",
       "start": 117.707,
       "end": 117.727,
       "score": 0.204,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "Ma",
@@ -9155,7 +9160,7 @@
       "start": 118.387,
       "end": 118.988,
       "score": 0.593,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "J'ai",
@@ -9582,28 +9587,28 @@
       "start": 135.25,
       "end": 136.012,
       "score": 0.157,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "qui",
       "start": 136.032,
       "end": 136.092,
       "score": 0.001,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "est",
       "start": 136.112,
       "end": 136.172,
       "score": 0.203,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "intéressant.",
       "start": 136.212,
       "end": 136.814,
       "score": 0.348,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Oui",
@@ -10002,21 +10007,21 @@
       "start": 154.302,
       "end": 154.723,
       "score": 0.545,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "je",
       "start": 154.743,
       "end": 154.823,
       "score": 0.763,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "vois.",
       "start": 154.883,
       "end": 155.524,
       "score": 0.808,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Les",
@@ -10478,77 +10483,77 @@
       "start": 171.867,
       "end": 172.688,
       "score": 0.871,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "?",
       "start": 172.708,
       "end": 172.728,
       "score": 0.593,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "Mais",
       "start": 172.748,
       "end": 172.828,
       "score": 0.428,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "qu'est-il",
       "start": 172.848,
       "end": 173.229,
       "score": 0.462,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "donc",
       "start": 173.249,
       "end": 173.349,
       "score": 0.914,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "de",
       "start": 173.389,
       "end": 173.429,
       "score": 0.76,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "plus",
       "start": 173.469,
       "end": 173.569,
       "score": 0.843,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "important",
       "start": 173.609,
       "end": 173.89,
       "score": 0.874,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "que",
       "start": 173.91,
       "end": 173.99,
       "score": 0.742,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "cela",
       "start": 174.03,
       "end": 174.691,
       "score": 0.896,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "?",
       "start": 174.711,
       "end": 174.731,
       "score": 0.26,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "Personnellement,",
@@ -10898,21 +10903,21 @@
       "start": 188.553,
       "end": 188.753,
       "score": 0.588,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "lien",
       "start": 188.773,
       "end": 188.933,
       "score": 0.389,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "y",
       "start": 188.953,
       "end": 188.973,
       "score": 0.681,
-      "speaker": "SPEAKER_01"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "a-t-il",
@@ -11052,126 +11057,126 @@
       "start": 194.679,
       "end": 194.859,
       "score": 0.377,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "voyons,",
       "start": 194.879,
       "end": 195.28,
       "score": 0.759,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "il",
       "start": 195.3,
       "end": 195.36,
       "score": 0.862,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "en",
       "start": 195.4,
       "end": 195.46,
       "score": 0.886,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "a",
       "start": 195.52,
       "end": 195.58,
       "score": 0.912,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "toujours",
       "start": 195.62,
       "end": 195.8,
       "score": 0.924,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "été",
       "start": 195.84,
       "end": 195.98,
       "score": 0.79,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "ainsi.",
       "start": 196.041,
       "end": 196.701,
       "score": 0.897,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "Et",
       "start": 196.741,
       "end": 196.801,
       "score": 0.649,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "puis,",
       "start": 196.841,
       "end": 197.062,
       "score": 0.66,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "prenez",
       "start": 197.082,
       "end": 197.302,
       "score": 0.655,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "garde",
       "start": 197.342,
       "end": 197.482,
       "score": 0.783,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "au",
       "start": 197.542,
       "end": 197.582,
       "score": 0,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "temps",
       "start": 197.602,
       "end": 197.702,
       "score": 0.001,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "que",
       "start": 197.722,
       "end": 197.782,
       "score": 0.269,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "vous",
       "start": 197.802,
       "end": 197.882,
       "score": 0.816,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "employez",
       "start": 197.923,
       "end": 198.243,
       "score": 0.845,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "mademoiselle.",
       "start": 198.303,
       "end": 199.624,
       "score": 0.475,
-      "speaker": "SPEAKER_02"
+      "speaker": "SPEAKER_01"
     },
     {
       "word": "Ah,",
@@ -11584,7 +11589,7 @@
       "start": 219.973,
       "end": 220.113,
       "score": 0.058,
-      "speaker": "SPEAKER_00"
+      "speaker": "SPEAKER_02"
     },
     {
       "word": "Et",
@@ -12563,7 +12568,8 @@
       "word": "fait.",
       "start": 262.171,
       "end": 262.272,
-      "score": 0.208
+      "score": 0.208,
+      "speaker": "SPEAKER_00"
     }
   ],
   "language": "fr"
