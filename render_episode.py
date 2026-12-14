@@ -147,6 +147,29 @@ Statics (personnages statiques, bulles d'emotion, icones, props...) :
         deduit du nombre de frames pour que le cycle dure exactement ce
         temps-la.
 
+    Pauses de session (pause_before / pause_after) :
+        Une "session" = l'affichage continu d'un idle : un element de
+        episode["statics"] (limite a son "active_window"), ou chacun de ses
+        "segments". Deux durees optionnelles, en secondes :
+          "pause_before" : static fige sur la 1ere frame avant la 1ere serie.
+          "pause_after"  : static fige sur la derniere frame apres la derniere
+                           serie.
+        Definies par idle dans static-settings.json, surchargeables dans
+        l'episode sur le static ou sur un segment. Priorite :
+        segment > static de l'episode > idle du static-settings.json.
+        Les pauses sont prises DANS la duree de la session (aucun decalage des
+        timings). "pause_seconds" reste la pause ENTRE les series.
+        - "pause_before" defini (meme a 0) : il remplace la pause initiale
+          issue de "pause_seconds".
+        - "pause_after_frame" : frame sur laquelle le static est fige pendant
+          "pause_after". Index dans la liste "frames" de l'idle (0 = 1ere,
+          -1 = derniere, defaut) ou nom de fichier ("3.png"). Meme niveaux de
+          surcharge que "pause_after".
+        - "pause_after" > 0 : seules les series completes sont jouees, la pause
+          finale peut donc etre plus longue que demande. Si meme la 1ere serie
+          ne rentre pas, elle est coupee.
+        Sans ces deux champs, le rendu est inchange.
+
 Overlays (voile grisé + particules) :
     Le champ optionnel "overlays" de l'episode (liste) superpose a la video
     un voile de couleur semi-transparent (blanc par defaut) avec fondu
@@ -1078,6 +1101,43 @@ def build_decor_idle_sequence(frames, fps_cfg, total_frames, video_fps,
     return seq
 
 
+def build_static_session_sequence(frames, fps_cfg, n_frames, video_fps,
+                                  pause_cfg=None, pause_before=None,
+                                  pause_after=None, after_frame=None):
+    """
+    Sequence idle d'UNE session de static avec pause_before / pause_after
+    (cf. docstring du module). None = champ non defini.
+    """
+    hold      = max(1, round(video_fps / fps_cfg))
+    cycle_len = len(frames) * hold
+
+    def random_pause():
+        if not pause_cfg:
+            return 0
+        p_min = float(pause_cfg.get("min", 3.0))
+        p_max = float(pause_cfg.get("max", p_min))
+        return int(random.uniform(p_min, p_max) * video_fps)
+
+    n_after = min(n_frames, round((pause_after or 0) * video_fps))
+    limit   = n_frames - n_after          # aucune serie au-dela
+    start   = round(pause_before * video_fps) if pause_before is not None else random_pause()
+
+    seq = [frames[0]] * n_frames
+    played_end = None
+    while start < limit:
+        if n_after and played_end is not None and start + cycle_len > limit:
+            break                         # pas de serie tronquee avant pause_after
+        length = min(cycle_len, limit - start)
+        for i in range(length):
+            seq[start + i] = frames[i // hold]
+        played_end = start + length
+        start = played_end + random_pause()
+
+    if n_after and played_end is not None:
+        seq[played_end:] = [after_frame or frames[-1]] * (n_frames - played_end)
+    return seq
+
+
 def build_static_timeline(static_cfg, total_frames, fps):
     """
     Sequence frame par frame de position/idle pour un personnage statique.
@@ -1101,7 +1161,8 @@ def build_static_timeline(static_cfg, total_frames, fps):
     reste actif jusqu'au "at_second" du suivant, ou jusqu'a la fin de
     l'episode pour le dernier.
 
-    Retourne une liste de total_frames dicts { "idle", "x", "y", "scale", "flip_x" }.
+    Retourne une liste de total_frames dicts { "idle", "x", "y", "scale", "flip_x",
+    "pause_before", "pause_after", "pause_after_frame" } (un meme dict par segment).
     """
     if "segments" in static_cfg:
         segments = sorted(static_cfg["segments"], key=lambda s: s.get("at_second", 0))
@@ -1128,6 +1189,10 @@ def build_static_timeline(static_cfg, total_frames, fps):
             "y":      seg["screen_position"]["y"],
             "scale":  float(seg.get("scale", 1.0)),
             "flip_x": bool(seg.get("flip_x", False)),
+            # Surcharges de pause : segment, sinon static de l'episode
+            "pause_before": seg.get("pause_before", static_cfg.get("pause_before")),
+            "pause_after":  seg.get("pause_after", static_cfg.get("pause_after")),
+            "pause_after_frame": seg.get("pause_after_frame", static_cfg.get("pause_after_frame")),
         }
         for f in range(f_start, f_end):
             timeline[f] = entry
@@ -2242,10 +2307,25 @@ def render_frames(episode, frame_sink, visemes_data=None, preview=False):
         seq_start, _ = resolve_decor_window(static_cfg, total_frames, fps)
         timeline = build_static_timeline(static_cfg, total_frames, fps)
 
-        # Ne precalcule que les sequences idle effectivement utilisees
-        idle_names_used = sorted({tl["idle"] for tl in timeline})
-        sprite_seq_by_idle = {}
-        for idle_name in idle_names_used:
+        # "active_window" (duree d'apparition / duree de vie du personnage
+        # statique) : meme champ et meme semantique que pour les décors
+        # (cf. resolve_decor_window()) — { "start_second": .., "duration_seconds": .. }.
+        # Absent -> visible sur toute la duree de l'episode (comportement
+        # historique, inchange).
+        f_start, f_end = resolve_decor_window(static_cfg, total_frames, fps)
+
+        # Une image idle par frame de la fenetre active, construite session par
+        # session (session = segment limite a la fenetre).
+        sprite_seq  = []
+        shared_seqs = {}   # sessions sans pause_before/after : sequence commune
+        s_start = f_start
+        while s_start < f_end:
+            tl = timeline[s_start]
+            s_end = s_start + 1
+            while s_end < f_end and timeline[s_end] is tl:
+                s_end += 1
+
+            idle_name = tl["idle"]
             if idle_name not in idles_cfg:
                 sys.exit(f"[ERREUR] Idle '{idle_name}' introuvable pour le "
                          f"personnage statique '{static_id}'.")
@@ -2269,28 +2349,53 @@ def render_frames(episode, frame_sink, visemes_data=None, preview=False):
                 fps_cfg = len(frames) / loop_duration_s
             else:
                 fps_cfg = idle_cfg.get("fps", 8)
-            # "pause_seconds" ({"min":.., "max":..}) optionnel : meme champ et
-            # meme semantique que pour un décor (cf. build_decor_idle_sequence())
-            # — pause sur la 1ere frame de l'idle entre deux cycles complets.
-            # loop_mode reste force a "loop" (jamais de ping-pong, a la
-            # difference d'un décor) : c'est ça, et seulement ça, qui garantit
-            # une alternance regulière. Avec min==max (comme "pause_seconds":
-            # {"min":1,"max":1}), la pause est fixe et deterministe a chaque
-            # cycle ; min!=max y reintroduit une irregularite (aleatoire),
-            # exactement comme pour un décor — a eviter si on veut un rythme
-            # strictement reguliere.
+            # "pause_seconds" ({"min":.., "max":..}) optionnel : pause sur la
+            # 1ere frame de l'idle ENTRE deux series. loop_mode reste force a
+            # "loop" (jamais de ping-pong, a la difference d'un décor).
             pause_cfg = idle_cfg.get("pause_seconds")
-            sprite_seq_by_idle[idle_name] = build_decor_idle_sequence(
-                frames, fps_cfg, max(0, total_frames - seq_start), fps,
-                pause_cfg=pause_cfg, loop_mode=DECOR_LOOP_LOOP,
-            )
 
-        # "active_window" (duree d'apparition / duree de vie du personnage
-        # statique) : meme champ et meme semantique que pour les décors
-        # (cf. resolve_decor_window()) — { "start_second": .., "duration_seconds": .. }.
-        # Absent -> visible sur toute la duree de l'episode (comportement
-        # historique, inchange).
-        f_start, f_end = resolve_decor_window(static_cfg, total_frames, fps)
+            # Episode (segment / static) prioritaire sur static-settings.json
+            pauses = {}
+            for key in ("pause_before", "pause_after"):
+                value = tl[key] if tl[key] is not None else idle_cfg.get(key)
+                if value is not None:
+                    value = float(value)
+                    if value < 0:
+                        sys.exit(f"[ERREUR] {key} doit etre >= 0 pour l'idle "
+                                 f"'{idle_name}' du personnage statique "
+                                 f"'{static_id}'.")
+                pauses[key] = value
+
+            # Frame de la pause_after : index (negatif accepte) ou nom de fichier
+            after_frame = tl["pause_after_frame"]
+            if after_frame is None:
+                after_frame = idle_cfg.get("pause_after_frame")
+            if after_frame is not None:
+                if isinstance(after_frame, str):
+                    if after_frame not in frames:
+                        sys.exit(f"[ERREUR] pause_after_frame '{after_frame}' absente "
+                                 f"des frames de l'idle '{idle_name}' du personnage "
+                                 f"statique '{static_id}'.")
+                else:
+                    try:
+                        after_frame = frames[int(after_frame)]
+                    except IndexError:
+                        sys.exit(f"[ERREUR] pause_after_frame hors limites pour l'idle "
+                                 f"'{idle_name}' du personnage statique '{static_id}' "
+                                 f"({len(frames)} frames).")
+
+            if all(v is None for v in pauses.values()):
+                if idle_name not in shared_seqs:
+                    shared_seqs[idle_name] = build_decor_idle_sequence(
+                        frames, fps_cfg, max(0, total_frames - seq_start), fps,
+                        pause_cfg=pause_cfg, loop_mode=DECOR_LOOP_LOOP,
+                    )
+                sprite_seq += shared_seqs[idle_name][s_start - seq_start:s_end - seq_start]
+            else:
+                sprite_seq += build_static_session_sequence(
+                    frames, fps_cfg, s_end - s_start, fps,
+                    pause_cfg=pause_cfg, after_frame=after_frame, **pauses)
+            s_start = s_end
 
         # "effects" (scale / fade / slide) : meme champ et meme semantique que
         # pour les décors (cf. build_decor_effect_sequence()), relatifs au
@@ -2305,8 +2410,7 @@ def render_frames(episode, frame_sink, visemes_data=None, preview=False):
             "static_id":          static_id,
             "color":              color,
             "timeline":           timeline,
-            "sprite_seq_by_idle": sprite_seq_by_idle,
-            "seq_offset":         seq_start,
+            "sprite_seq":         sprite_seq,
             "frame_start":        f_start,
             "frame_end":          f_end,
             "effect_seq":         effect_seq,
@@ -2367,7 +2471,7 @@ def render_frames(episode, frame_sink, visemes_data=None, preview=False):
                     continue  # hors de sa fenetre d'apparition ("active_window")
 
                 tl          = entry["timeline"][f]
-                sprite_file = entry["sprite_seq_by_idle"][tl["idle"]][f - entry["seq_offset"]]
+                sprite_file = entry["sprite_seq"][f - entry["frame_start"]]
 
                 scale_mult, opacity, dx, dy = entry["effect_seq"][f - entry["frame_start"]]
                 if opacity <= 0.0:
