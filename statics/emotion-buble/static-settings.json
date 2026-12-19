@@ -86,342 +86,6 @@
         }
       }
     },
-    "books": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "handshake": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "bowing-man": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "mirror": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "tools": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "bulb": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "turtle": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "cash": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "alarm-clock": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "question-marks-expressed": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "mountain": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "biceps": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "alarm": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "wine": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "ruler": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "lotus": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "open-book": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "hearths": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "exclamation-mark": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "question-marks-thoughts": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "hand-clock": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "magnifying-glass": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "scale": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
-    "disguised-face": {
-      "fps": 1,
-      "loop_mode": "loop",
-      "duration_seconds": 1,
-      "pause_seconds": {
-        "min": 0,
-        "max": 0
-      },
-      "colors": {
-        "voie-de-la-savane": {
-          "frames": ["1.png"]
-        }
-      }
-    },
     "chicken-expressed": {
       "fps": 1,
       "loop_mode": "loop",
@@ -436,7 +100,7 @@
         }
       }
     },
-    "dagger": {
+    "biceps-skinny": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -450,7 +114,7 @@
         }
       }
     },
-    "masks": {
+    "fire": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -464,7 +128,7 @@
         }
       }
     },
-    "cloud-raining": {
+    "rat": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -478,7 +142,7 @@
         }
       }
     },
-    "crown": {
+    "pinnochio": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -492,7 +156,7 @@
         }
       }
     },
-    "hand-writing": {
+    "jesus": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -506,7 +170,7 @@
         }
       }
     },
-    "jar": {
+    "city": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -520,7 +184,7 @@
         }
       }
     },
-    "planet": {
+    "show-man": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -534,7 +198,7 @@
         }
       }
     },
-    "temple": {
+    "hearth-white": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -548,7 +212,7 @@
         }
       }
     },
-    "coins": {
+    "diamond": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -562,7 +226,7 @@
         }
       }
     },
-    "statue": {
+    "lips-biting": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -576,7 +240,7 @@
         }
       }
     },
-    "sage": {
+    "sunglasses-biceps": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -590,7 +254,7 @@
         }
       }
     },
-    "angel": {
+    "stars": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -604,7 +268,7 @@
         }
       }
     },
-    "pen": {
+    "pocket-light": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -618,7 +282,21 @@
         }
       }
     },
-    "clover": {
+    "thumb-down": {
+      "fps": 1,
+      "loop_mode": "loop",
+      "duration_seconds": 1,
+      "pause_seconds": {
+        "min": 0,
+        "max": 0
+      },
+      "colors": {
+        "voie-de-la-savane": {
+          "frames": ["1.png"]
+        }
+      }
+    },
+    "rat": {
       "fps": 1,
       "loop_mode": "loop",
       "duration_seconds": 1,
@@ -637,6 +315,34 @@
       "loop_mode": "loop",
       "duration_seconds": 1,
       "pause_seconds": {
+        "min": "0",
+        "max": 0
+      },
+      "colors": {
+        "voie-de-la-savane": {
+          "frames": ["1.png"]
+        }
+      }
+    },
+    "diva": {
+      "fps": 1,
+      "loop_mode": "loop",
+      "duration_seconds": 1,
+      "pause_seconds": {
+        "min": 0,
+        "max": 0
+      },
+      "colors": {
+        "voie-de-la-savane": {
+          "frames": ["1.png"]
+        }
+      }
+    },
+    "handcuffs": {
+      "fps": 1,
+      "loop_mode": "loop",
+      "duration_seconds": 1,
+      "pause_seconds": {
         "min": 0,
         "max": 0
       },
@@ -648,3 +354,4 @@
     }
   }
 }
+
