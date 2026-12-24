@@ -1422,31 +1422,6 @@
     },
     {
       "start": 50.244,
-      "end": 50.606,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 50.606,
-      "end": 50.679,
-      "viseme": "A"
-    },
-    {
-      "start": 50.679,
-      "end": 50.766,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 50.766,
-      "end": 50.839,
-      "viseme": "A"
-    },
-    {
-      "start": 50.839,
-      "end": 51.22,
-      "viseme": "O"
-    },
-    {
-      "start": 51.22,
       "end": 137.367,
       "viseme": "CLOSED"
     },
@@ -2634,21 +2609,36 @@
   "SPEAKER_00": [
     {
       "start": 0.0,
-      "end": 51.24,
+      "end": 60.433,
       "viseme": "CLOSED"
     },
     {
-      "start": 51.24,
-      "end": 51.312,
-      "viseme": "CONS"
+      "start": 60.433,
+      "end": 60.493,
+      "viseme": "L"
     },
     {
-      "start": 51.312,
-      "end": 51.507,
+      "start": 60.493,
+      "end": 60.775,
       "viseme": "E"
     },
     {
-      "start": 51.507,
+      "start": 60.775,
+      "end": 60.812,
+      "viseme": "CONS"
+    },
+    {
+      "start": 60.812,
+      "end": 61.049,
+      "viseme": "O"
+    },
+    {
+      "start": 61.049,
+      "end": 61.214,
+      "viseme": "E"
+    },
+    {
+      "start": 61.214,
       "end": 63.114,
       "viseme": "CLOSED"
     },
@@ -3444,111 +3434,11 @@
     },
     {
       "start": 92.997,
-      "end": 93.058,
+      "end": 93.077,
       "viseme": "E"
     },
     {
-      "start": 93.058,
-      "end": 93.129,
-      "viseme": "CONS"
-    },
-    {
-      "start": 93.129,
-      "end": 93.39,
-      "viseme": "O"
-    },
-    {
-      "start": 93.39,
-      "end": 93.495,
-      "viseme": "CONS"
-    },
-    {
-      "start": 93.495,
-      "end": 93.748,
-      "viseme": "E"
-    },
-    {
-      "start": 93.748,
-      "end": 93.863,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 93.863,
-      "end": 93.993,
-      "viseme": "E"
-    },
-    {
-      "start": 93.993,
-      "end": 94.21,
-      "viseme": "CONS"
-    },
-    {
-      "start": 94.21,
-      "end": 94.37,
-      "viseme": "O"
-    },
-    {
-      "start": 94.37,
-      "end": 94.474,
-      "viseme": "CONS"
-    },
-    {
-      "start": 94.474,
-      "end": 94.669,
-      "viseme": "E"
-    },
-    {
-      "start": 94.669,
-      "end": 94.819,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 94.819,
-      "end": 94.881,
-      "viseme": "CONS"
-    },
-    {
-      "start": 94.881,
-      "end": 94.963,
-      "viseme": "L"
-    },
-    {
-      "start": 94.963,
-      "end": 95.136,
-      "viseme": "A"
-    },
-    {
-      "start": 95.136,
-      "end": 95.281,
-      "viseme": "O"
-    },
-    {
-      "start": 95.281,
-      "end": 95.36,
-      "viseme": "A"
-    },
-    {
-      "start": 95.36,
-      "end": 95.516,
-      "viseme": "CONS"
-    },
-    {
-      "start": 95.516,
-      "end": 95.646,
-      "viseme": "E"
-    },
-    {
-      "start": 95.646,
-      "end": 95.822,
-      "viseme": "CONS"
-    },
-    {
-      "start": 95.822,
-      "end": 96.016,
-      "viseme": "E"
-    },
-    {
-      "start": 96.016,
+      "start": 93.077,
       "end": 96.201,
       "viseme": "CLOSED"
     },
@@ -3769,46 +3659,11 @@
     },
     {
       "start": 102.662,
-      "end": 102.868,
+      "end": 102.746,
       "viseme": "L"
     },
     {
-      "start": 102.868,
-      "end": 102.939,
-      "viseme": "CONS"
-    },
-    {
-      "start": 102.939,
-      "end": 103.069,
-      "viseme": "A"
-    },
-    {
-      "start": 103.069,
-      "end": 103.124,
-      "viseme": "L"
-    },
-    {
-      "start": 103.124,
-      "end": 103.254,
-      "viseme": "O"
-    },
-    {
-      "start": 103.254,
-      "end": 103.368,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 103.368,
-      "end": 103.453,
-      "viseme": "CONS"
-    },
-    {
-      "start": 103.453,
-      "end": 103.713,
-      "viseme": "E"
-    },
-    {
-      "start": 103.713,
+      "start": 102.746,
       "end": 104.009,
       "viseme": "CLOSED"
     },
@@ -4054,43 +3909,8 @@
     },
     {
       "start": 111.818,
-      "end": 111.978,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 111.978,
-      "end": 112.26,
-      "viseme": "E"
-    },
-    {
-      "start": 112.26,
-      "end": 112.412,
-      "viseme": "A"
-    },
-    {
-      "start": 112.412,
-      "end": 112.499,
-      "viseme": "E"
-    },
-    {
-      "start": 112.499,
-      "end": 112.599,
-      "viseme": "CONS"
-    },
-    {
-      "start": 112.599,
-      "end": 112.743,
-      "viseme": "A"
-    },
-    {
-      "start": 112.743,
-      "end": 112.811,
-      "viseme": "CONS"
-    },
-    {
-      "start": 112.811,
       "end": 113.019,
-      "viseme": "E"
+      "viseme": "CLOSED"
     },
     {
       "start": 113.019,
@@ -4854,21 +4674,6 @@
     },
     {
       "start": 173.462,
-      "end": 176.717,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 176.717,
-      "end": 176.782,
-      "viseme": "O"
-    },
-    {
-      "start": 176.782,
-      "end": 176.977,
-      "viseme": "E"
-    },
-    {
-      "start": 176.977,
       "end": 185.048,
       "viseme": "CLOSED"
     },
@@ -5564,36 +5369,11 @@
     },
     {
       "start": 235.682,
-      "end": 235.882,
+      "end": 236.703,
       "viseme": "CLOSED"
     },
     {
-      "start": 235.882,
-      "end": 235.993,
-      "viseme": "E"
-    },
-    {
-      "start": 235.993,
-      "end": 236.143,
-      "viseme": "CONS"
-    },
-    {
-      "start": 236.143,
-      "end": 236.253,
-      "viseme": "A"
-    },
-    {
-      "start": 236.253,
-      "end": 236.345,
-      "viseme": "CONS"
-    },
-    {
-      "start": 236.345,
-      "end": 236.492,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 236.492,
+      "start": 236.703,
       "end": 236.903,
       "viseme": "A"
     },
@@ -6551,11 +6331,11 @@
   "SPEAKER_02": [
     {
       "start": 0.0,
-      "end": 59.732,
+      "end": 59.872,
       "viseme": "CLOSED"
     },
     {
-      "start": 59.732,
+      "start": 59.872,
       "end": 60.004,
       "viseme": "O"
     },
@@ -6571,36 +6351,11 @@
     },
     {
       "start": 60.281,
-      "end": 60.433,
+      "end": 60.413,
       "viseme": "O"
     },
     {
-      "start": 60.433,
-      "end": 60.493,
-      "viseme": "L"
-    },
-    {
-      "start": 60.493,
-      "end": 60.775,
-      "viseme": "E"
-    },
-    {
-      "start": 60.775,
-      "end": 60.812,
-      "viseme": "CONS"
-    },
-    {
-      "start": 60.812,
-      "end": 61.049,
-      "viseme": "O"
-    },
-    {
-      "start": 61.049,
-      "end": 61.214,
-      "viseme": "E"
-    },
-    {
-      "start": 61.214,
+      "start": 60.413,
       "end": 61.614,
       "viseme": "CLOSED"
     },
@@ -6801,6 +6556,186 @@
     },
     {
       "start": 81.718,
+      "end": 93.137,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 93.137,
+      "end": 93.39,
+      "viseme": "O"
+    },
+    {
+      "start": 93.39,
+      "end": 93.495,
+      "viseme": "CONS"
+    },
+    {
+      "start": 93.495,
+      "end": 93.748,
+      "viseme": "E"
+    },
+    {
+      "start": 93.748,
+      "end": 93.863,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 93.863,
+      "end": 93.993,
+      "viseme": "E"
+    },
+    {
+      "start": 93.993,
+      "end": 94.21,
+      "viseme": "CONS"
+    },
+    {
+      "start": 94.21,
+      "end": 94.37,
+      "viseme": "O"
+    },
+    {
+      "start": 94.37,
+      "end": 94.474,
+      "viseme": "CONS"
+    },
+    {
+      "start": 94.474,
+      "end": 94.669,
+      "viseme": "E"
+    },
+    {
+      "start": 94.669,
+      "end": 94.819,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 94.819,
+      "end": 94.881,
+      "viseme": "CONS"
+    },
+    {
+      "start": 94.881,
+      "end": 94.963,
+      "viseme": "L"
+    },
+    {
+      "start": 94.963,
+      "end": 95.136,
+      "viseme": "A"
+    },
+    {
+      "start": 95.136,
+      "end": 95.281,
+      "viseme": "O"
+    },
+    {
+      "start": 95.281,
+      "end": 95.36,
+      "viseme": "A"
+    },
+    {
+      "start": 95.36,
+      "end": 95.516,
+      "viseme": "CONS"
+    },
+    {
+      "start": 95.516,
+      "end": 95.646,
+      "viseme": "E"
+    },
+    {
+      "start": 95.646,
+      "end": 95.822,
+      "viseme": "CONS"
+    },
+    {
+      "start": 95.822,
+      "end": 96.016,
+      "viseme": "E"
+    },
+    {
+      "start": 96.016,
+      "end": 102.868,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 102.868,
+      "end": 102.939,
+      "viseme": "CONS"
+    },
+    {
+      "start": 102.939,
+      "end": 103.069,
+      "viseme": "A"
+    },
+    {
+      "start": 103.069,
+      "end": 103.124,
+      "viseme": "L"
+    },
+    {
+      "start": 103.124,
+      "end": 103.254,
+      "viseme": "O"
+    },
+    {
+      "start": 103.254,
+      "end": 103.368,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 103.368,
+      "end": 103.453,
+      "viseme": "CONS"
+    },
+    {
+      "start": 103.453,
+      "end": 103.713,
+      "viseme": "E"
+    },
+    {
+      "start": 103.713,
+      "end": 111.978,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 111.978,
+      "end": 112.26,
+      "viseme": "E"
+    },
+    {
+      "start": 112.26,
+      "end": 112.412,
+      "viseme": "A"
+    },
+    {
+      "start": 112.412,
+      "end": 112.499,
+      "viseme": "E"
+    },
+    {
+      "start": 112.499,
+      "end": 112.599,
+      "viseme": "CONS"
+    },
+    {
+      "start": 112.599,
+      "end": 112.743,
+      "viseme": "A"
+    },
+    {
+      "start": 112.743,
+      "end": 112.811,
+      "viseme": "CONS"
+    },
+    {
+      "start": 112.811,
+      "end": 112.999,
+      "viseme": "E"
+    },
+    {
+      "start": 112.999,
       "end": 114.421,
       "viseme": "CLOSED"
     },
@@ -7576,6 +7511,21 @@
     },
     {
       "start": 176.197,
+      "end": 176.717,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 176.717,
+      "end": 176.782,
+      "viseme": "O"
+    },
+    {
+      "start": 176.782,
+      "end": 176.977,
+      "viseme": "E"
+    },
+    {
+      "start": 176.977,
       "end": 178.539,
       "viseme": "CLOSED"
     },
@@ -8686,6 +8636,41 @@
     },
     {
       "start": 226.503,
+      "end": 235.882,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 235.882,
+      "end": 235.993,
+      "viseme": "E"
+    },
+    {
+      "start": 235.993,
+      "end": 236.143,
+      "viseme": "CONS"
+    },
+    {
+      "start": 236.143,
+      "end": 236.253,
+      "viseme": "A"
+    },
+    {
+      "start": 236.253,
+      "end": 236.345,
+      "viseme": "CONS"
+    },
+    {
+      "start": 236.345,
+      "end": 236.492,
+      "viseme": "CLOSED"
+    },
+    {
+      "start": 236.492,
+      "end": 236.683,
+      "viseme": "A"
+    },
+    {
+      "start": 236.683,
       "end": 242.99,
       "viseme": "CLOSED"
     },
@@ -9831,33 +9816,6 @@
     },
     {
       "start": 319.928,
-      "end": 320.309,
-      "viseme": "CLOSED"
-    }
-  ],
-  "UNKNOWN": [
-    {
-      "start": 0.0,
-      "end": 61.234,
-      "viseme": "CLOSED"
-    },
-    {
-      "start": 61.234,
-      "end": 61.309,
-      "viseme": "O"
-    },
-    {
-      "start": 61.309,
-      "end": 61.486,
-      "viseme": "A"
-    },
-    {
-      "start": 61.486,
-      "end": 61.594,
-      "viseme": "O"
-    },
-    {
-      "start": 61.594,
       "end": 320.309,
       "viseme": "CLOSED"
     }
