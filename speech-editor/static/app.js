@@ -491,6 +491,7 @@
     const startX = ev.clientX;
     const origStart = seg.start || 0;
     const origEnd = seg.end || 0;
+    const origWords = (seg.words || []).map((w) => ({ ...w }));
 
     function onMove(mv) {
       const dt = (mv.clientX - startX) / state.pxPerSec;
@@ -504,6 +505,7 @@
         seg.start = ns;
         seg.end = ns + dur;
       }
+      fitWords(seg, origWords);
       markDirty();
       renderTimeline();
       if (state.selectedSegment === seg) renderEditor();
@@ -529,6 +531,29 @@
       score: 1.0,
       speaker: seg.speaker,
     }));
+  }
+
+  // Recale les mots sur les bornes actuelles du segment : un déplacement les décale,
+  // un redimensionnement les étire/compresse proportionnellement.
+  function fitWords(seg, source = seg.words) {
+    if (!Array.isArray(source) || !source.length) return;
+    const timed = source.filter((w) => isFinite(w.start) && isFinite(w.end));
+    const from = timed.length ? Math.min(...timed.map((w) => w.start)) : 0;
+    const to = timed.length ? Math.max(...timed.map((w) => w.end)) : 0;
+    if (to <= from) { regenerateWords(seg); return; }
+    const ratio = (seg.end - seg.start) / (to - from);
+    const map = (t) => +(seg.start + (t - from) * ratio).toFixed(3);
+    seg.words = source.map((w) => {
+      const copy = { ...w };
+      if (isFinite(w.start)) copy.start = map(w.start);
+      if (isFinite(w.end)) copy.end = map(w.end);
+      return copy;
+    });
+  }
+
+  // Vrai si le segment n'a pas d'alignement réel (nouveau, ou mots générés par l'éditeur).
+  function hasNoAlignment(seg) {
+    return (seg.words || []).every((w) => w.score === 1);
   }
 
   // ---------------- audio ----------------
@@ -710,6 +735,7 @@
       if (!state.selectedSegment) return;
       const v = parseFloat(dom.segStart.value);
       if (!isNaN(v)) state.selectedSegment.start = clamp(v, 0, (state.selectedSegment.end || v) - 0.01);
+      fitWords(state.selectedSegment);
       markDirty();
       renderTimeline(); renderEditor(); renderNowStrip();
     });
@@ -717,13 +743,16 @@
       if (!state.selectedSegment) return;
       const v = parseFloat(dom.segEnd.value);
       if (!isNaN(v)) state.selectedSegment.end = Math.max(v, (state.selectedSegment.start || 0) + 0.01);
+      fitWords(state.selectedSegment);
       markDirty();
       renderTimeline(); renderEditor(); renderNowStrip();
     });
 
     dom.segText.addEventListener("input", () => {
       if (!state.selectedSegment) return;
+      const generated = hasNoAlignment(state.selectedSegment);
       state.selectedSegment.text = dom.segText.value;
+      if (generated) regenerateWords(state.selectedSegment);
       markDirty();
       updateSyncWarning();
       renderTimeline();
@@ -745,6 +774,7 @@
       const copy = JSON.parse(JSON.stringify(seg));
       copy.start = seg.end;
       copy.end = seg.end + dur;
+      fitWords(copy);
       state.data.segments.push(copy);
       markDirty();
       rebuildLanes();
